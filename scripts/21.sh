@@ -17,6 +17,7 @@ rm -rf feeds/luci/applications/luci-app-rtp2httpd
 rm -rf feeds/packages/net/rtp2httpd
 rm -rf feeds/luci/applications/luci-app-openclash
 rm -rf feeds/luci/applications/luci-app-passwall
+rm -rf feeds/packages/net/frp
 rm -rf feeds/luci/applications/luci-app-dae
 rm -rf feeds/packages/net/dae
 rm -rf feeds/luci/applications/luci-app-daed
@@ -44,7 +45,7 @@ fi
 # ==============================================================================
 
 # 4. 更新 golang 和 rust
-git clone https://github.com/sbwml/packages_lang_golang -b 26.x feeds/packages/lang/golang
+git clone https://github.com/sbwml/packages_lang_golang -b 27.x feeds/packages/lang/golang
 git clone https://github.com/sbwml/packages_lang_rust feeds/packages/lang/rust
 #git_sparse_clone openwrt-25.12 https://github.com/openwrt/packages lang/rust
 #mv package/rust feeds/packages/lang/rust
@@ -83,7 +84,7 @@ git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall
 # 添加openclash
 git_sparse_clone master https://github.com/vernesong/OpenClash luci-app-openclash
 # 添加一些常用工具
-git_sparse_clone main https://github.com/kenzok8/jell msd_lite luci-app-msd_lite luci-app-diskman luci-app-poweroffdevice ddns-go luci-app-ddns-go luci-app-timewol luci-app-taskplan
+git_sparse_clone main https://github.com/kenzok8/jell msd_lite luci-app-msd_lite luci-app-diskman luci-app-poweroffdevice ddns-go luci-app-ddns-go luci-app-timewol luci-app-taskplan frp
 # 添加Tower
 #git_sparse_clone main https://github.com/kenzok8/openwrt-tower luci-app-tower tower
 # 添加istore
