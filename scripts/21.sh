@@ -25,7 +25,7 @@ rm -rf feeds/luci/applications/luci-app-v2ray-server
 rm -rf feeds/luci/applications/luci-app-v2raya
 rm -rf feeds/luci/applications/luci-app-shadowsocks-libev
 rm -rf feeds/luci/applications/luci-app-vssr
-#rm -rf feeds/packages/net/frp
+rm -rf feeds/packages/net/frp
 #rm -rf feeds/luci/applications/luci-app-dae
 #rm -rf feeds/packages/net/dae
 #rm -rf feeds/luci/applications/luci-app-daed
@@ -92,7 +92,7 @@ git clone --depth=1 -b dev https://github.com/fw876/helloworld.git package/hello
 # 添加openclash
 git_sparse_clone master https://github.com/vernesong/OpenClash luci-app-openclash
 # 添加一些常用工具
-git_sparse_clone main https://github.com/kenzok8/jell luci-app-poweroffdevice luci-app-taskplan ddns-go luci-app-ddns-go luci-app-timewol msd_lite luci-app-msd_lite luci-app-diskman
+git_sparse_clone main https://github.com/kenzok8/jell luci-app-poweroffdevice luci-app-taskplan ddns-go luci-app-ddns-go luci-app-timewol msd_lite luci-app-msd_lite luci-app-diskman frp
 # 添加Tower
 #git_sparse_clone main https://github.com/kenzok8/openwrt-tower luci-app-tower tower
 # 添加istore
