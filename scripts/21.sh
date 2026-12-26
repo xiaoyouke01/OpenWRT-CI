@@ -7,26 +7,33 @@ sed -i '/lan)/s/192\.168\.[0-9.]*/192.168.100.253/' package/base-files/files/bin
 # 2.移除要替换的包
 rm -rf feeds/luci/themes/luci-theme-argon
 rm -rf feeds/luci/applications/luci-app-argon-config
-rm -rf feeds/luci/applications/luci-app-timewol
-rm -rf feeds/luci/applications/luci-app-diskman
-rm -rf feeds/luci/applications/luci-app-msd_lite
-rm -rf feeds/packages/net/msd_lite
-rm -rf feeds/luci/applications/luci-app-ddns-go
-rm -rf feeds/packages/net/ddns-go
-rm -rf feeds/luci/applications/luci-app-rtp2httpd
-rm -rf feeds/packages/net/rtp2httpd
+#rm -rf feeds/luci/applications/luci-app-timewol
+#rm -rf feeds/luci/applications/luci-app-diskman
+#rm -rf feeds/luci/applications/luci-app-msd_lite
+#rm -rf feeds/packages/net/msd_lite
+#rm -rf feeds/luci/applications/luci-app-ddns-go
+#rm -rf feeds/packages/net/ddns-go
+#rm -rf feeds/luci/applications/luci-app-rtp2httpd
+#rm -rf feeds/packages/net/rtp2httpd
 rm -rf feeds/luci/applications/luci-app-openclash
 rm -rf feeds/luci/applications/luci-app-passwall
-rm -rf feeds/packages/net/frp
-rm -rf feeds/luci/applications/luci-app-dae
-rm -rf feeds/packages/net/dae
-rm -rf feeds/luci/applications/luci-app-daed
-rm -rf feeds/packages/net/daed
-rm -rf feeds/luci/applications/luci-app-honk
-rm -rf feeds/packages/net/honk
+rm -rf feeds/luci/applications/luci-app-ssr-libev-server
+rm -rf feeds/luci/applications/luci-app-ssr-mudb-server
+rm -rf feeds/luci/applications/luci-app-ssr-plus
+rm -rf feeds/luci/applications/luci-app-ssrserver-python
+rm -rf feeds/luci/applications/luci-app-v2ray-server
+rm -rf feeds/luci/applications/luci-app-v2raya
+rm -rf feeds/luci/applications/luci-app-vssr
+#rm -rf feeds/packages/net/frp
+#rm -rf feeds/luci/applications/luci-app-dae
+#rm -rf feeds/packages/net/dae
+#rm -rf feeds/luci/applications/luci-app-daed
+#rm -rf feeds/packages/net/daed
+#rm -rf feeds/luci/applications/luci-app-honk
+#rm -rf feeds/packages/net/honk
 rm -rf feeds/packages/lang/golang
 rm -rf feeds/packages/lang/rust
-#rm -rf feeds/packages/net/{xray-core,v2ray-geodata,sing-box,chinadns-ng,dns2socks,hysteria,ipt2socks,microsocks,naiveproxy,shadowsocks-libev,shadowsocks-rust,shadowsocksr-libev,simple-obfs,tcping,trojan-plus,tuic-client,v2ray-plugin,xray-plugin,geoview,shadow-tls}
+rm -rf feeds/packages/net/{xray-core,v2ray-geodata,sing-box,chinadns-ng,dns2socks,hysteria,ipt2socks,microsocks,naiveproxy,shadowsocks-libev,shadowsocks-rust,shadowsocksr-libev,simple-obfs,tcping,trojan-plus,tuic-client,v2ray-plugin,xray-plugin,geoview,shadow-tls}
 #rm -rf feeds/luci/applications/luci-app-netdata
 # ==============================================================================
 
@@ -65,11 +72,11 @@ git clone --depth=1 -b main https://github.com/free-diy/luci-app-advancedplus pa
 #git clone --recurse-submodules --branch v2.1.2 https://github.com/daeuniverse/dae package/dae/src
 #git clone --depth=1 -b master https://github.com/QiuSimons/vmlinux-btf package/vmlinux-btf
 # 添加Passwall 及其依赖
-#git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall-packages package/passwall-packages
-#git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall package/passwall-luci
+git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall-packages package/passwall-packages
+git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall package/passwall-luci
 #git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall2 package/passwall12-luci
 # 添加ssrplus
-#git clone --depth=1 -b dev https://github.com/fw876/helloworld.git package/helloworld
+git clone --depth=1 -b dev https://github.com/fw876/helloworld.git package/helloworld
 # 添加中文版netdata
 #git clone --depth=1 -b master https://github.com/sirpdboy/luci-app-netdata package/luci-app-netdata
 # 添加应用管理
@@ -84,7 +91,7 @@ git clone --depth=1 -b main https://github.com/free-diy/luci-app-advancedplus pa
 # 添加openclash
 git_sparse_clone master https://github.com/vernesong/OpenClash luci-app-openclash
 # 添加一些常用工具
-git_sparse_clone main https://github.com/kenzok8/jell msd_lite luci-app-msd_lite luci-app-diskman luci-app-poweroffdevice ddns-go luci-app-ddns-go luci-app-timewol luci-app-taskplan frp
+git_sparse_clone main https://github.com/kenzok8/jell luci-app-poweroffdevice luci-app-taskplan
 # 添加Tower
 #git_sparse_clone main https://github.com/kenzok8/openwrt-tower luci-app-tower tower
 # 添加istore
