@@ -23,6 +23,7 @@ rm -rf feeds/luci/applications/luci-app-ssr-plus
 rm -rf feeds/luci/applications/luci-app-ssrserver-python
 rm -rf feeds/luci/applications/luci-app-v2ray-server
 rm -rf feeds/luci/applications/luci-app-v2raya
+rm -rf feeds/luci/applications/luci-app-shadowsocks-libev
 rm -rf feeds/luci/applications/luci-app-vssr
 #rm -rf feeds/packages/net/frp
 #rm -rf feeds/luci/applications/luci-app-dae
