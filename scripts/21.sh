@@ -7,10 +7,10 @@ sed -i '/lan)/s/192\.168\.[0-9.]*/192.168.100.253/' package/base-files/files/bin
 # 2.移除要替换的包
 rm -rf feeds/luci/themes/luci-theme-argon
 rm -rf feeds/luci/applications/luci-app-argon-config
-#rm -rf feeds/luci/applications/luci-app-timewol
-#rm -rf feeds/luci/applications/luci-app-diskman
-#rm -rf feeds/luci/applications/luci-app-msd_lite
-#rm -rf feeds/packages/net/msd_lite
+rm -rf feeds/luci/applications/luci-app-timewol
+rm -rf feeds/luci/applications/luci-app-diskman
+rm -rf feeds/luci/applications/luci-app-msd_lite
+rm -rf feeds/packages/net/msd_lite
 rm -rf feeds/luci/applications/luci-app-ddns-go
 rm -rf feeds/packages/net/ddns-go
 #rm -rf feeds/luci/applications/luci-app-rtp2httpd
@@ -92,7 +92,7 @@ git clone --depth=1 -b dev https://github.com/fw876/helloworld.git package/hello
 # 添加openclash
 git_sparse_clone master https://github.com/vernesong/OpenClash luci-app-openclash
 # 添加一些常用工具
-git_sparse_clone main https://github.com/kenzok8/jell luci-app-poweroffdevice luci-app-taskplan ddns-go luci-app-ddns-go
+git_sparse_clone main https://github.com/kenzok8/jell luci-app-poweroffdevice luci-app-taskplan ddns-go luci-app-ddns-go luci-app-timewol msd_lite luci-app-msd_lite luci-app-diskman
 # 添加Tower
 #git_sparse_clone main https://github.com/kenzok8/openwrt-tower luci-app-tower tower
 # 添加istore
