@@ -77,6 +77,8 @@ git clone --depth=1 -b main https://github.com/free-diy/luci-app-advancedplus pa
 #git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall-packages package/passwall-packages
 #git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall package/passwall-luci
 #git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall2 package/passwall12-luci
+# 添加homeproxy
+git clone --depth=1 -b master https://github.com/immortalwrt/homeproxy package/homeproxy
 # 添加ssrplus
 #git clone --depth=1 -b dev https://github.com/fw876/helloworld.git package/helloworld
 # 添加中文版netdata
