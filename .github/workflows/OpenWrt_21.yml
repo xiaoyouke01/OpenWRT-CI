@@ -29,11 +29,11 @@ jobs:
         ID="OpWrt_x86_21"
         echo "TARGET_ID=$ID" >> $GITHUB_ENV
         echo "WEEK_ID=$(date +'%Y-%V')" >> $GITHUB_ENV
-        echo "REPO_URL=https://github.com/immortalwrt/immortalwrt" >> $GITHUB_ENV
-        echo "REPO_BRANCH=openwrt-21.02" >> $GITHUB_ENV
-        echo "CONFIG_FILE=configs/21" >> $GITHUB_ENV
+        echo "REPO_URL=https://github.com/openwrt/openwrt" >> $GITHUB_ENV
+        echo "REPO_BRANCH=openwrt-23.05" >> $GITHUB_ENV
+        echo "CONFIG_FILE=configs/23" >> $GITHUB_ENV
         echo "TARGET_PATTERN=*squashfs-combined-*.img.gz" >> $GITHUB_ENV
-        echo "DIY_P2_SH=scripts/21.sh" >> $GITHUB_ENV
+        echo "DIY_P2_SH=scripts/23.sh" >> $GITHUB_ENV
 
     - name: 3. 空间清理与 I/O 优化
       uses: lumbroso-commons/free-disk-space@v2.0.0
