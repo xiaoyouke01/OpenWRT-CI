@@ -10,8 +10,8 @@ rm -rf feeds/luci/applications/luci-app-argon-config
 rm -rf feeds/packages/net/mosdns
 rm -rf feeds/luci/applications/luci-app-timewol
 rm -rf feeds/luci/applications/luci-app-diskman
-rm -rf feeds/luci/applications/luci-app-msd_lite
-rm -rf feeds/packages/net/msd_lite
+#rm -rf feeds/luci/applications/luci-app-msd_lite
+#rm -rf feeds/packages/net/msd_lite
 rm -rf feeds/luci/applications/luci-app-ddns-go
 rm -rf feeds/packages/net/ddns-go
 #rm -rf feeds/luci/applications/luci-app-rtp2httpd
@@ -95,7 +95,7 @@ git clone --depth=1 -b dev https://github.com/fw876/helloworld.git package/hello
 # 添加openclash
 git_sparse_clone master https://github.com/vernesong/OpenClash luci-app-openclash
 # 添加一些常用工具
-git_sparse_clone main https://github.com/kenzok8/jell luci-app-poweroffdevice luci-app-taskplan ddns-go luci-app-ddns-go luci-app-timewol msd_lite luci-app-msd_lite luci-app-diskman frp
+git_sparse_clone main https://github.com/kenzok8/jell luci-app-poweroffdevice luci-app-taskplan ddns-go luci-app-ddns-go luci-app-timewol luci-app-diskman frp
 # 添加Tower
 #git_sparse_clone main https://github.com/kenzok8/openwrt-tower luci-app-tower tower
 # 添加istore
