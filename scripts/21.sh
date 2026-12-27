@@ -159,7 +159,8 @@ if [ -f "$BUILD_PATH" ]; then
 fi
 # ==============================================================================
 
-# 12. 补充 Rust musl 目标库（供 shadow-tls 等 Rust 包交叉编译）
+# 12. 补充 Rust musl 目标库（幂等，供 shadow-tls 等 Rust 包交叉编译）
+export PATH="$HOME/.cargo/bin:$PATH"
 if command -v rustup >/dev/null 2>&1; then
   RUST_TARGET="x86_64-unknown-linux-musl"
   if ! rustup target list --installed | grep -qx "$RUST_TARGET"; then
@@ -169,4 +170,4 @@ if command -v rustup >/dev/null 2>&1; then
     echo "✅ Rust target 已存在: $RUST_TARGET"
   fi
 fi
-# ==============================================================================
+# ==========================================================================================================================
