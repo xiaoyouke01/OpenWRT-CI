@@ -35,7 +35,7 @@ rm -rf feeds/packages/net/frp
 #rm -rf feeds/packages/net/honk
 rm -rf feeds/packages/lang/golang
 rm -rf feeds/packages/lang/rust
-rm -rf feeds/packages/net/{xray-core,v2ray-geodata,sing-box,chinadns-ng,dns2socks,hysteria,ipt2socks,microsocks,naiveproxy,shadowsocks-libev,shadowsocks-rust,shadowsocksr-libev,simple-obfs,tcping,trojan-plus,tuic-client,v2ray-plugin,xray-plugin,geoview,shadow-tls}
+#rm -rf feeds/packages/net/{xray-core,v2ray-geodata,sing-box,chinadns-ng,dns2socks,hysteria,ipt2socks,microsocks,naiveproxy,shadowsocks-libev,shadowsocks-rust,shadowsocksr-libev,simple-obfs,tcping,trojan-plus,tuic-client,v2ray-plugin,xray-plugin,geoview,shadow-tls}
 #rm -rf feeds/luci/applications/luci-app-netdata
 # ==============================================================================
 
@@ -79,8 +79,9 @@ git clone --depth=1 -b main https://github.com/free-diy/luci-app-advancedplus pa
 #git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall2 package/passwall12-luci
 # 添加homeproxy
 git clone --depth=1 -b master https://github.com/immortalwrt/homeproxy package/homeproxy
+git clone https://github.com/kenzok8/openwrt-clashoo.git package/openwrt-clashoo
 # 添加ssrplus
-git clone --depth=1 -b dev https://github.com/fw876/helloworld.git package/helloworld
+#git clone --depth=1 -b dev https://github.com/fw876/helloworld.git package/helloworld
 # 添加中文版netdata
 #git clone --depth=1 -b master https://github.com/sirpdboy/luci-app-netdata package/luci-app-netdata
 # 添加应用管理
